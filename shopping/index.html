@@ -1,0 +1,63 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf7ef"><meta name="robots" content="noindex"><title>Список покупок · Birthday Dinner</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:740px;padding:0 16px 70px;background:#faf7ef;color:#253f32;font:16px/1.4 system-ui,sans-serif}
+header{padding:24px 2px 0;position:relative}a{color:#7d392e;text-decoration:none;font-size:14px}h1{font:normal clamp(31px,7vw,48px) Georgia;margin:17px 0 6px;letter-spacing:-1px}
+svg{position:absolute;right:2px;top:17px;width:clamp(57px,15vw,80px);transform:rotate(9deg)}
+nav{position:sticky;top:0;z-index:2;background:#faf7ef;padding:14px 0 12px}
+#counts,summary,label,.tabs{display:flex;align-items:center;gap:12px}#counts,summary{justify-content:space-between}#counts{font-size:14px}
+.track{height:7px;background:#e6e5d8;border-radius:6px;margin:9px 0 16px}#bar{background:#52734a;height:100%;border-radius:6px;transition:width .2s}
+button,input{font:inherit;color:inherit}button,summary,label{cursor:pointer;touch-action:manipulation}
+button{border:none;background:transparent;padding:11px 6px;border-radius:24px;font-size:14px;font-weight:600;flex:1}
+.tabs{background:#edece1;padding:3px;border-radius:28px;gap:0}button[aria-pressed=true]{background:#284e3b;color:white}
+input[type=search]{width:100%;border:1px solid #deddd0;border-radius:12px;background:#fffefa;padding:11px 14px;margin-top:12px}
+details{margin:8px 0 16px;border:1px solid #e6e2d5;border-radius:18px;background:#fffefa;overflow:hidden}
+summary{font:21px/1.2 Georgia;padding:18px 15px;background:#e7ecdf;list-style:none}summary::-webkit-details-marker{display:none}
+summary span{white-space:nowrap;margin-left:auto;font:14px system-ui}summary:after{content:'+'}details[open] summary:after{content:'−'}
+label{min-height:60px;padding:13px 15px;border-top:1px solid #eeeae2;scroll-margin-top:210px}
+input[type=checkbox]{width:25px;height:25px;flex:none;margin:0;accent-color:#345d43}
+label span{flex:1}strong{font-size:15px;color:#863f30;text-align:right;max-width:42%}small{display:block;color:#716f63;font-size:13px;margin-top:4px}
+label:has(:checked) :is(span,strong){color:#777e72;text-decoration:line-through}
+footer{color:#65695d;font-size:14px}#warning{color:#973226}#empty{text-align:center;padding:20px}
+</style>
+<header><a href="../">← Меню и рецепты</a><h1>Список покупок</h1>
+<svg viewBox="0 0 88 88" aria-hidden="true"><g fill="none" stroke="#416345" stroke-width="3" stroke-linecap="round"><path d="M22 56Q48 40 51 9Q49 36 66 50"/><path fill="#76925b" d="M50 14Q23 0 7 27Q37 33 50 14Z"/></g><g fill="#a93835"><circle cx="23" cy="61" r="20"/><circle cx="65" cy="57" r="19"/></g><path d="M11 59q1-6 6-7M54 55q0-5 5-7" stroke="#fddcc1" stroke-width="4" fill="none" stroke-linecap="round"/></svg></header>
+<nav><div id="counts" aria-live="polite"><b id="total"></b><span id="left"></span></div><div class="track"><div id="bar"></div></div>
+<div class="tabs"><button>Все</button><button>Осталось</button><button>Куплено</button></div><input id="query" type="search" placeholder="Найти продукт" aria-label="Найти продукт"></nav>
+<div id="warning" hidden>Браузер не сохраняет отметки. Оставь страницу открытой.</div><main></main><p id="empty" hidden></p>
+<footer>Нажми на строку, чтобы поставить или снять галочку. Отметки сохраняются в этом браузере.<p>Торт рассчитан на форму 40 × 40 см, трайфлы — на 30 порций по 150–180 мл. Кебаб и шашлык заказываем отдельно.</p><a href="../">Вернуться к меню и рецептам →</a></footer>
+<script>
+const groups=[["Овощи, фрукты и зелень",[["Картофель","6,5 кг"],["Черри","2,55 кг"],["Огурцы","1,45 кг"],["Свёкла сырая","1,2 кг"],["Болгарский перец","700 г"],["Репчатый лук","500 г"],["Красный лук","200 г"],["Чеснок","8 зубчиков"],["Романо / айсберг","1,2 кг"],["Руккола","300 г"],["Базилик","50 листиков"],["Петрушка","110 г"],["Кинза","75 г"],["Укроп","30 г"],["Апельсины","1,2 кг"],["Лимоны","2 шт."],["Виноград","1,1 кг (500 г на сырную тарелку и 600 г на фруктовую)"],["Клубника","1,5 кг"],["Бананы","3–4 шт."],["Киви","4–5 шт."],["Мандарины","5–6 шт."]]],["Мясо, рыба и яйца",[["Куриное филе","3 кг"],["Тунец без жидкости","500 г"],["Яйца для рулетиков","8 шт."],["Крабовые палочки","600 г"],["Икра мойвы с креветкой","120 г"],["Салями","500 г"],["Прошутто / ветчина","500 г"]]],["Сыры, сливки и молоко",[["Сливочный творожный сыр без добавок","2,8 кг (1,255 кг на блюда и 1,4 кг на десерты)"],["Мини-моцарелла","50 шариков (примерно 500–600 г)"],["Моцарелла для запекания / сулугуни","400 г"],["Пармезан","550 г"],["Фета","600 г"],["Бри / камамбер","500 г"],["Гауда / маасдам","500 г"],["Сливки 33–35%","2 л"],["Молоко","1 л"]]],["Лаваш, лепёшки, печенье и бисквит",[["Тонкий лаваш","6 шт."],["Круглые лепёшки 25–30 см","24 шт."],["Мини-тарталетки","60 шт."],["Сухарики","400 г"],["Савоярди для торта","1,2 кг (6 пачек по 200 г)"],["Основа для трайфлов","850–900 г готового бисквита или 650–750 г бисквитного печенья. Если мама печёт, продукты ниже"]]],["Соусы, консервы и масло",[["Гуакамоле готовый","900 г"],["Чесночный соус готовый","1 кг"],["Соус Цезарь","600 г"],["Кукуруза без жидкости","420 г"],["Оливки без рассола","400 г"],["Оливковое масло","260 мл"],["Растительное масло","385 мл"],["Терияки","100 мл"],["Шрирача","3 ч. л."],["Мёд","50 г"],["Зернистая горчица","50 г"]]],["Орехи, шоколад и специи",[["Кедровые орехи","100 г"],["Кешью","200 г"],["Грецкие орехи","200 г"],["Кунжут","20 г"],["Итальянские травы","7 ч. л."],["Сушёный чеснок","6,5 ч. л."],["Копчёная паприка","5 ч. л."],["Соль и чёрный перец","проверить дома"],["Специи для курицы","проверить дома"],["Фисташки очищенные несолёные или готовая крошка","100 г"],["Сахарная пудра","400 г"],["Ванильный экстракт","около 30 мл"],["Тёмный или молочный шоколад","150 г"],["Белый шоколад","80–100 г"]]],["Если бисквит печёте дома",[["Яйца для бисквита","10 шт. дополнительно (всего с рулетиками 18 шт.)"],["Мука","300 г"],["Сахар","300 г"]]],["Для сборки и подачи",[["Шпажки","50 шт."],["Формочки для трайфлов","30 шт., проверить запас"],["Маленькие ложки для трайфлов","30 шт."],["Пищевая плёнка"],["Пергамент"],["Контейнеры"]]]],key='birthday-dinner:shopping:dec26', $=s=>document.querySelector(s),buttons=[...document.querySelectorAll('button')],q=$('#query');
+let done=new Set(),mode=0;
+try{done=new Set(JSON.parse(localStorage.getItem(key)||'[]'))}catch{$('#warning').hidden=false}
+function make(tag,parent,txt){let child=document.createElement(tag);parent.append(child);if(txt)child.textContent=txt;return child}
+const sections=groups.map(([title,items])=>{
+let box=make('details',$('main'));box.open=true;
+let counter=make('span',make('summary',box,title));
+let rows=items.map(([name,amount=''])=>{
+let line=make('label',box),check=make('input',line);check.type='checkbox';check.checked=done.has(name);
+let desc=make('span',line,name),parts=amount.split(/ (?=\()|, (?=проверить)/);
+if(parts[0].length>19)make('small',desc,amount);else{if(parts[1])make('small',desc,parts[1]);make('strong',line,parts[0])}
+check.onchange=()=>{if(check.checked)done.add(name);else done.delete(name);
+try{localStorage.setItem(key,JSON.stringify([...done]))}catch{$('#warning').hidden=false}refresh()};
+return {line,check,name}
+});return {box,counter,rows}
+});
+function norm(s){return s.toLowerCase().replaceAll('ё','е').trim()}
+function refresh(){
+let n=0,total=0,visible=0,term=norm(q.value);
+buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)));
+for(let {box,counter,rows} of sections){
+let count=0,shown=0;
+for(let {line,check,name} of rows){
+if(check.checked)count++;
+let show=norm(name).includes(term)&&(mode===0||check.checked===(mode===2));
+line.style.display=show?'flex':'none';if(show)shown++;
+}
+box.hidden=!shown;counter.textContent=count+' / '+rows.length;visible+=shown;n+=count;total+=rows.length
+}
+$('#total').textContent='Куплено '+n+' из '+total;$('#left').textContent='Осталось '+(total-n);$('#bar').style.width=n/total*100+'%';
+$('#empty').hidden=!!visible;$('#empty').textContent=term?'Ничего не найдено':mode===2?'Пока нет отмеченных покупок':'Всё куплено!'
+}
+function filter(){sections.forEach(s=>s.box.open=true);refresh();window.scrollTo(0,0)}
+buttons.forEach((b,i)=>b.onclick=()=>{mode=i;filter()});q.oninput=filter;refresh();
+</script></html>
