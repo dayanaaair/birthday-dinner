@@ -1,6 +1,6 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>День рождения Дианы · меню</title><style>
-*{box-sizing:border-box}body{margin:0;background:#f8f4ec;color:#382d26;font:16px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:24px}header{padding:40px 0 24px}h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.15}h1{font-size:clamp(38px,7vw,72px);margin:10px 0}h2{font-size:34px}h3{font-size:25px;margin:12px 0}small,.muted{color:#74695b}nav{position:sticky;top:0;background:#f8f4ecf5;padding:12px 0;z-index:2;display:flex;gap:8px;flex-wrap:wrap}a,button{color:#fff;background:#53634a;border:0;border-radius:20px;padding:8px 15px;text-decoration:none;font:inherit;cursor:pointer}section{scroll-margin-top:85px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}.card{background:#fffdf8;border:1px solid #e4d9c9;border-radius:18px;overflow:hidden;padding:18px}.card img{width:100%;height:180px;object-fit:cover;border-radius:10px}.hero{width:100%;border-radius:18px}.tag{color:#53634a;font-weight:600}.stats{display:flex;gap:12px;flex-wrap:wrap}.stats span{background:#e8e5d7;padding:8px 16px;border-radius:12px}details{margin-top:12px}summary{cursor:pointer;font-weight:600}li{margin:5px 0}.shopping{columns:2;column-gap:24px}.shopping label{display:flex;align-items:center;gap:10px;border-bottom:1px solid #e6dece;padding:9px 0;break-inside:avoid}.shopping input{accent-color:#53634a;width:19px;height:19px;flex-shrink:0}.shopping input:checked+span{text-decoration:line-through;opacity:.5}.shopping strong{margin-left:auto;white-space:nowrap}progress{width:100%;accent-color:#53634a}footer{margin:40px 0;color:#74695b}@media(max-width:650px){.shopping{columns:1}main{padding:14px}}@media print{nav,button{display:none}.card{break-inside:avoid}details> *{display:block}.hero{max-width:600px}}
-</style><main><header><small>19 ДЕКАБРЯ · ПРАЗДНИЧНЫЙ СТОЛ</small><h1>Birthday dinner</h1><p>Меню, рецепты и закупки для дня рождения Дианы.</p><div class="stats"><span>40 порций</span><span>35 посадочных мест</span><span>5 зон подачи</span></div></header><nav><a href="#menu">Меню</a><a href="shopping/?v=2">Покупки</a><a href="#plan">График</a><a href="#table">Стол</a></nav><section id="menu"><h2>Что готовим</h2><p class="muted">Все количества указаны на пять зон подачи. Для одной зоны дели ингредиенты на пять. Гуакамоле и чесночный соус отмечены как покупные. Соль, перец и специи по вкусу. Количества ориентировочные, с запасом там, где он указан.</p><div class="grid" id="cards"></div></section><section id="buy"><h2>Покупки</h2><a href="shopping/?v=2">Полный список с десертами →</a><details><summary>Предыдущие отметки без десертов (архив)</summary><p id="status"></p><progress id="progress"></progress><p><button id="reset">Сбросить отметки</button> <button onclick="window.print()">Печать</button></p><div class="shopping" id="shopping"></div></details></section><section id="plan"><h2>План готовки</h2><div class="grid"><article class="card"><h3>18 декабря</h3><ul><li>Отварить свёклу и приготовить заправки.</li><li>Обжарить орехи, натереть пармезан, приготовить сухарики.</li><li>Приготовить курицу для Цезаря и начинку для тако.</li><li>Приготовить начинку для тарталеток, вырезать кружки лепёшек.</li><li>Быстро охладить готовые продукты и хранить отдельно при температуре до 4 °C.</li></ul></article><article class="card"><h3>19 декабря</h3><ul><li>Утром: собрать рулеты и охладить, подготовить овощи и посуду.</li><li>За 1–2 часа: собрать капрезе, нарезки и салаты без заправки.</li><li>Перед подачей: запечь картофель партиями, тако и тарталетки; разложить готовые гуакамоле и чесночный соус.</li><li>Нарезать рулеты, заправить салаты, добавить сухарики. Разнести блюда по пяти зонам.</li><li>Не держать скоропортящиеся блюда при комнатной температуре дольше 2 часов; пополнять из холодильника.</li></ul></article></div></section><section id="table"><h2>П-образный стол</h2><img class="hero" src="assets/banquet-table.jpg" alt="Вариант сервировки П-образного праздничного стола"><p class="muted">Визуальный референс, не точная схема количества тарелок. План: 55 общих блюд и салатниц + 10 пиал, 35 персональных тарелок. Шашлык и кебаб — по пять блюд.</p></section><footer>Расчёты сохранены на 40 человек, несмотря на 35 посадочных мест. Десерты учтены в полном списке покупок.</footer></main><script>
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>День рождения Дианы · меню и рецепты</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f8f4ec;color:#382d26;font:16px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:24px}header{padding:40px 0 24px}h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.15}h1{font-size:clamp(38px,7vw,72px);margin:10px 0}h2{font-size:34px}h3{font-size:25px;margin:12px 0}small,.muted{color:#74695b}nav{position:sticky;top:0;background:#f8f4ecf5;padding:12px 0;z-index:2;display:flex;gap:8px;flex-wrap:wrap}a,button{color:#fff;background:#53634a;border:0;border-radius:20px;padding:8px 15px;text-decoration:none;font:inherit;cursor:pointer}section{scroll-margin-top:95px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}.card{background:#fffdf8;border:1px solid #e4d9c9;border-radius:18px;overflow:hidden;padding:18px}.card img{width:100%;height:180px;object-fit:cover;border-radius:10px}.hero{width:100%;border-radius:18px}.tag{color:#53634a;font-weight:600}.stats{display:flex;gap:12px;flex-wrap:wrap}.stats span{background:#e8e5d7;padding:8px 16px;border-radius:12px}details{margin-top:12px}summary{cursor:pointer;font-weight:600}li{margin:5px 0}.shopping{columns:2;column-gap:24px}.shopping label{display:flex;align-items:center;gap:10px;border-bottom:1px solid #e6dece;padding:9px 0;break-inside:avoid}.shopping input{accent-color:#53634a;width:19px;height:19px;flex-shrink:0}.shopping input:checked+span{text-decoration:line-through;opacity:.5}.shopping strong{margin-left:auto;white-space:nowrap}progress{width:100%;accent-color:#53634a}footer{margin:40px 0;color:#74695b}@media(max-width:650px){.shopping{columns:1}main{padding:14px}nav{gap:5px;padding:8px 0}nav a{font-size:13px;padding:7px 10px}section{scroll-margin-top:110px}}@media print{nav,button{display:none}.card{break-inside:avoid}details> *{display:block}.hero{max-width:600px}}
+</style><main><header><small>19 ДЕКАБРЯ · ПРАЗДНИЧНЫЙ СТОЛ</small><h1>Birthday dinner</h1><p>Меню, рецепты и закупки для дня рождения Дианы.</p><div class="stats"><span>40 порций</span><span>35 посадочных мест</span><span>5 зон подачи</span></div></header><nav><a href="#menu">Закуски и горячее</a><a href="#desserts">Десерты</a><a href="shopping/?v=3">Покупки</a><a href="#plan">График</a><a href="#table">Стол</a></nav><section id="menu"><h2>Что готовим</h2><p class="muted">Все количества указаны на пять зон подачи. Для одной зоны дели ингредиенты на пять. Гуакамоле и чесночный соус отмечены как покупные. Соль, перец и специи по вкусу. Количества ориентировочные, с запасом там, где он указан.</p><div class="grid" id="cards"></div></section><section id="desserts"><h2>Десерты и фрукты</h2><p class="muted">Тирамису на форму 40 × 40 см, 30 трайфлов по 150–180 мл и одна фруктовая тарелка. Для трёх вкусов трайфлов используй одну порцию крема и одну порцию бисквита.</p><div class="grid" id="dessert-cards"></div></section><section id="buy"><h2>Покупки</h2><a href="shopping/?v=3">Полный список с десертами →</a><details><summary>Предыдущие отметки без десертов (архив)</summary><p id="status"></p><progress id="progress"></progress><p><button id="reset">Сбросить отметки</button> <button onclick="window.print()">Печать</button></p><div class="shopping" id="shopping"></div></details></section><section id="plan"><h2>План готовки</h2><div class="grid"><article class="card"><h3>18 декабря</h3><ul><li>Собрать тирамису и убрать в холодильник на ночь. Если бисквит для трайфлов домашний, испечь и остудить коржи.</li><li>Отварить свёклу и приготовить заправки.</li><li>Обжарить орехи, натереть пармезан, приготовить сухарики.</li><li>Приготовить курицу для Цезаря и начинку для тако.</li><li>Приготовить начинку для тарталеток, вырезать кружки лепёшек.</li><li>Быстро охладить готовые продукты и хранить отдельно при температуре до 4 °C.</li></ul></article><article class="card"><h3>19 декабря</h3><ul><li>Утром: собрать рулеты и охладить, подготовить овощи и посуду.</li><li>За 2–3 часа: собрать трайфлы и убрать в холодильник.</li><li>За 1–2 часа: собрать капрезе, нарезки и салаты без заправки.</li><li>Перед подачей: запечь картофель партиями, тако и тарталетки; разложить готовые гуакамоле и чесночный соус.</li><li>Нарезать рулеты, заправить салаты, добавить сухарики. Разнести блюда по пяти зонам.</li><li>Украсить тирамису и трайфлы, разложить фрукты.</li><li>Не держать скоропортящиеся блюда при комнатной температуре дольше 2 часов; пополнять из холодильника.</li></ul></article></div></section><section id="table"><h2>П-образный стол</h2><img class="hero" src="assets/banquet-table.jpg" alt="Вариант сервировки П-образного праздничного стола"><p class="muted">Визуальный референс, не точная схема количества тарелок. План: 55 общих блюд и салатниц + 10 пиал, 35 персональных тарелок. Шашлык и кебаб — по пять блюд.</p></section><footer><p>Меню рассчитано на 40 человек. Десерты включены в полный список покупок.</p><p><a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures">Температуры готовности мяса</a></p></footer></main><script>
 const data = [
   [
     "Рулетики с тунцом",
@@ -40,7 +40,7 @@ const data = [
     ],
     [
       "Отварить яйца вкрутую, натереть. Слить жидкость с тунца, размять.",
-      "Нарезать огурцы соломкой и обсушить. Смазать 5 листов сыром, распределить начинку и зелень.",
+      "Нарезать огурцы соломкой и промокнуть. На каждый из пяти листов намазать около 180 г сыра, распределить тунец, яйца, огурец и укроп.",
       "Свернуть, охладить 2–3 часа, обрезать края и нарезать по 10 кусочков."
     ],
     "19 декабря утром; шестой лист — запас. Тунец: примерно 4 банки по 185 г, проверить массу без жидкости."
@@ -203,9 +203,9 @@ const data = [
     ],
     [
       "Вырезать 60 кружков диаметром 9–10 см (примерно 3 из лепёшки).",
-      "Обжарить мелко нарезанную курицу, добавить лук, перец, специи; довести курицу до готовности.",
+      "Обжарить мелко нарезанную курицу на растительном масле, добавить лук, перец и специи. Готовить, пока центр кусочков курицы не достигнет 74 °C.",
       "Добавить кукурузу и творожный сыр, перемешивать 2 минуты.",
-      "Наполнить кружки, сложить, посыпать сыром. Запекать 15 минут при 190–200 °C."
+      "Разложить начинку по кружкам и добавить тёртую моцареллу или сулугуни. Сложить пополам, запекать около 15 минут при 190–200 °C. Посыпать петрушкой."
     ],
     "Начинка и кружки 18 декабря, сборка и запекание 19-го. Выход исходного рецепта неизвестен; проверить размер первого тако."
   ],
@@ -268,7 +268,7 @@ const data = [
       ]
     ],
     [
-      "Обжарить или запечь курицу со специями, остудить, нарезать.",
+      "Приправить курицу, обжарить на масле или запечь до 74 °C в центре. Быстро охладить и нарезать.",
       "Промыть и обсушить салат, разрезать черри, натереть сыр.",
       "Разделить на пять салатниц; соус и сухарики добавить перед подачей."
     ],
@@ -481,7 +481,7 @@ const data = [
       ]
     ],
     [
-      "Крупно нарезать овощи.",
+      "Нарезать огурцы крупно, черри пополам, красный лук тонкими полукольцами.",
       "В блендере измельчить кинзу, чеснок, орехи и масло. Добавить до 150 мл воды и соль.",
       "Заправить овощи непосредственно перед подачей."
     ],
@@ -489,23 +489,241 @@ const data = [
   ],
   [
     "Кебаб",
-    "5 блюд · без расчёта",
+    "Заказ на пять блюд",
     "assets/dish-12.jpg",
     [],
     [
       "Подать горячим в каждой из пяти зон."
     ],
-    "Количество, закупка и рецепт мяса не рассчитываются по твоей просьбе."
+    "При заказе готового блюда продукты из домашнего варианта не нужны.",
+    {
+      "title": "Домашний вариант на 1 кг фарша",
+      "ings": [
+        [
+          "Говяжий или бараний фарш",
+          1000,
+          "г"
+        ],
+        [
+          "Репчатый лук",
+          150,
+          "г"
+        ],
+        [
+          "Соль",
+          15,
+          "г"
+        ],
+        [
+          "Молотая зира",
+          1,
+          "ч. л."
+        ],
+        [
+          "Чёрный перец",
+          0.5,
+          "ч. л."
+        ]
+      ],
+      "steps": [
+        "Мелко нарезать лук, отжать лишний сок и вымесить с фаршем и специями до липкости. Убрать в холодильник на 30–60 минут.",
+        "Влажными руками сформировать продолговатые кебабы на шампурах. Жарить над углями или на гриле, переворачивая, до 71 °C в центре.",
+        "Если кебаб заказан готовым, разложить его горячим на пять блюд перед подачей."
+      ]
+    }
   ],
   [
     "Шашлык",
-    "5 блюд · без расчёта",
+    "Заказ на пять блюд",
     "assets/dish-13.jpg",
     [],
     [
       "Подать горячим в каждой из пяти зон."
     ],
-    "Количество, закупка и рецепт мяса не рассчитываются по твоей просьбе."
+    "При заказе готового блюда продукты из домашнего варианта не нужны.",
+    {
+      "title": "Домашний вариант на 1 кг свинины",
+      "ings": [
+        [
+          "Свиная шея",
+          1000,
+          "г"
+        ],
+        [
+          "Репчатый лук",
+          250,
+          "г"
+        ],
+        [
+          "Растительное масло",
+          30,
+          "мл"
+        ],
+        [
+          "Соль",
+          12,
+          "г"
+        ],
+        [
+          "Чёрный перец",
+          0.5,
+          "ч. л."
+        ]
+      ],
+      "steps": [
+        "Нарезать свинину кусочками примерно по 4 см. Лук нарезать полукольцами и слегка помять. Смешать мясо с луком, маслом, солью и перцем, накрыть и убрать в холодильник на 2–4 часа.",
+        "Убрать лук с кусочков, нанизать мясо на шампуры и готовить над углями без открытого пламени, регулярно переворачивая. Довести до 63 °C в центре, затем дать отдохнуть минимум 3 минуты.",
+        "Если шашлык заказан готовым, разложить его горячим на пять блюд перед подачей."
+      ]
+    }
   ]
-];const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const fmt=(n,u)=>u==='г'&&n>=1000?`${(n/1000).toLocaleString('ru-RU')} кг`:`${n.toLocaleString('ru-RU')} ${u}`;const cards=document.querySelector('#cards');const totals=new Map();data.forEach(([name,portion,img,ings,steps,note])=>{cards.insertAdjacentHTML('beforeend',`<article class="card">${img?`<img alt="${esc(name)}" src="${img}">`:''}<h3>${esc(name)}</h3><div class="tag">${esc(portion)}</div><details open><summary>Продукты</summary><ul>${ings.map(([a,b,c])=>`<li>${esc(a)} — ${fmt(b,c)}</li>`).join('')||'<li>Без расчёта</li>'}</ul></details><details><summary>Как готовить</summary><ol>${steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></details><p class="muted">${esc(note)}</p></article>`);ings.forEach(([a,b,c])=>{let k=a+'|'+c;totals.set(k,(totals.get(k)||0)+b)})});let saved={};try{saved=JSON.parse(localStorage.getItem('birthday-shopping-v1')||'{}')}catch(e){}const shopping=document.querySelector('#shopping');function update(){const all=[...shopping.querySelectorAll('input')];const n=all.filter(x=>x.checked).length;document.querySelector('#status').textContent=`Куплено: ${n} из ${all.length}`;document.querySelector('#progress').max=all.length;document.querySelector('#progress').value=n;try{localStorage.setItem('birthday-shopping-v1',JSON.stringify(saved))}catch(e){}};[...totals].sort((a,b)=>a[0].localeCompare(b[0],'ru')).forEach(([k,n])=>{let [a,u]=k.split('|');const l=document.createElement('label');l.innerHTML=`<input type="checkbox"><span>${esc(a)}</span><strong>${fmt(n,u)}</strong>`;const x=l.querySelector('input');x.checked=!!saved[k];x.onchange=()=>{saved[k]=x.checked;update()};shopping.append(l)});document.querySelector('#reset').onclick=()=>{saved={};shopping.querySelectorAll('input').forEach(x=>x.checked=false);update()};update();
+];
+const desserts = [
+  [
+    "Клубничный тирамису",
+    "Форма 40 × 40 см · два слоя савоярди",
+    [
+      "Савоярди — до 1,2 кг с запасом на подрезку",
+      "Сливочный творожный сыр — 800 г",
+      "Сливки 33–35% — 1 кг",
+      "Сахарная пудра — 200 г",
+      "Ванильный экстракт — 20 г",
+      "Клубника — около 1,05 кг",
+      "Молоко — 500–600 мл для пропитки",
+      "Очищенные несолёные фисташки — 100 г",
+      "Белый шоколад — 60 г"
+    ],
+    [
+      "Разложить сухие савоярди по дну в один слой, чтобы понять, сколько нужно на два слоя. Клубнику промыть и хорошо обсушить. Около 750 г нарезать внутрь, примерно 300 г оставить на верх.",
+      "Размешать холодный творожный сыр с пудрой и ванилью до гладкости. Отдельно взбить холодные сливки до мягких пиков, затем лопаткой вмешать их в сыр в 2–3 приёма.",
+      "Быстро обмакнуть савоярди в холодное молоко и выложить в форму. Распределить половину крема, добавить нарезанную клубнику. Сверху уложить второй слой пропитанного печенья и остальной крем.",
+      "Накрыть и убрать в холодильник на ночь. Перед подачей украсить клубникой, крупно дроблёной фисташкой и стружкой белого шоколада."
+    ],
+    "Для 35 × 35 см умножь количества на 0,77. Для 45 × 45 см — на 1,27. Печенье удобнее пересчитать сухой раскладкой."
+  ],
+  [
+    "Крем для трайфлов",
+    "На все 30 стаканчиков · около 50 г на каждый",
+    [
+      "Сливочный творожный сыр — 600 г",
+      "Сливки 33–35% — 750 г",
+      "Сахарная пудра — 150 г",
+      "Ванильный экстракт — 10 г"
+    ],
+    [
+      "Перемешать холодный творожный сыр с пудрой и ванилью до гладкости. Отдельно взбить холодные сливки до мягких пиков.",
+      "Вмешать сливки лопаткой в 2–3 приёма. Разделить крем примерно по 500 г на каждый из трёх вкусов и переложить в кондитерский мешок или раскладывать ложкой."
+    ],
+    "Готового бисквита на три вкуса нужно 850–900 г. Для варианта с бисквитным печеньем взять 650–750 г и распределить поровну."
+  ],
+  [
+    "Домашний ванильный бисквит",
+    "Два коржа · основа на все 30 трайфлов",
+    [
+      "Яйца — 10 шт.",
+      "Сахар — 300 г",
+      "Пшеничная мука — 300 г",
+      "Ваниль — по желанию"
+    ],
+    [
+      "Разогреть духовку до 170 °C. Застелить дно двух форм 22–24 см пергаментом. Если форма одна, испечь два коржа по очереди, каждый раз замешивая половину порции из 5 яиц, 150 г сахара и 150 г муки.",
+      "Взбить яйца с сахаром и ванилью 8–12 минут, пока масса не посветлеет и след от венчика не будет держаться пару секунд.",
+      "Просеять муку и вмешать лопаткой в несколько приёмов движениями снизу вверх. Разлить по формам и выпекать примерно 25–35 минут, до сухой шпажки.",
+      "Дать коржам полностью остыть. Нарезать кубиками или раскрошить. Взвесить 850–900 г и разделить на три партии."
+    ],
+    "Можно испечь заранее. Для готового бисквита или печенья этот рецепт пропусти."
+  ],
+  [
+    "Ванильные трайфлы с клубникой",
+    "10 стаканчиков",
+    [
+      "Крем для трайфлов — около 500 г",
+      "Бисквит — 280–300 г",
+      "Клубника — 350–400 г, часть оставить для верха",
+      "Белый шоколад — 20 г"
+    ],
+    [
+      "Обсушить клубнику и нарезать небольшими кусочками. На дно каждого стаканчика положить немного бисквита, затем крем и клубнику.",
+      "Добавить ещё немного бисквита и закрыть кремом. Перед подачей украсить клубникой и стружкой белого шоколада."
+    ],
+    "Оставить в холодильнике на 2–3 часа для пропитки."
+  ],
+  [
+    "Шоколадные трайфлы",
+    "10 стаканчиков",
+    [
+      "Крем для трайфлов — около 500 г",
+      "Бисквит — 280–300 г",
+      "Тёмный или молочный шоколад — 150 г (100 г на ганаш, 50 г на верх)",
+      "Сливки 33–35% — 80 г отдельно от крема"
+    ],
+    [
+      "Порубить 100 г шоколада. Нагреть сливки до появления пара, залить шоколад, подождать 1–2 минуты и размешать до гладкости. Остудить до комнатной температуры.",
+      "Разложить бисквит и крем по стаканчикам. Добавить тонкий слой ганаша, затем ещё немного бисквита и крема. Сверху натереть оставшийся шоколад."
+    ],
+    "Охладить 2–3 часа."
+  ],
+  [
+    "Банановые трайфлы",
+    "10 стаканчиков",
+    [
+      "Крем для трайфлов — около 500 г",
+      "Бисквит — 280–300 г",
+      "Бананы — 3–4 шт."
+    ],
+    [
+      "Выложить немного бисквита и крема. Нарезать бананы непосредственно перед сборкой, разложить на креме.",
+      "Добавить ещё немного бисквита, закрыть банан кремом и посыпать бисквитной крошкой."
+    ],
+    "Собрать 19 декабря, за 2–3 часа до подачи."
+  ],
+  [
+    "Фруктовая тарелка",
+    "Одно общее блюдо",
+    [
+      "Виноград — 600 г отдельно от сырно-мясной тарелки",
+      "Киви — 4–5 шт.",
+      "Мандарины — 5–6 шт."
+    ],
+    [
+      "Промыть и обсушить фрукты. Виноград разделить на маленькие гроздья, киви очистить и нарезать полукружьями, мандарины разобрать на дольки.",
+      "Разложить фрукты группами по цветам на одном блюде перед подачей."
+    ],
+    ""
+  ]
+];const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const fmt=(n,u)=>u==='г'&&n>=1000?`${(n/1000).toLocaleString('ru-RU')} кг`:`${n.toLocaleString('ru-RU')} ${u}`;
+const totals = new Map();
+
+function list(items, tag) {
+  return "<" + tag + ">" + items.map(item => "<li>" + esc(item) + "</li>").join("") + "</" + tag + ">";
+}
+
+function ingredientLines(ingredients) {
+  return ingredients.map(([name, amount, unit]) => name + " — " + fmt(amount, unit));
+}
+
+function renderRecipe(container, name, portion, image, ingredients, steps, note, optional) {
+  const img = image ? '<img alt="' + esc(name) + '" src="' + esc(image) + '" loading="lazy">' : "";
+  const products = ingredients.length ? "<details open><summary>Продукты</summary>" + list(ingredients, "ul") + "</details>" : "";
+  const homeRecipe = optional ? "<details><summary>" + esc(optional.title) + "</summary>" + list(ingredientLines(optional.ings), "ul") + list(optional.steps, "ol") + "</details>" : "";
+  container.insertAdjacentHTML("beforeend", '<article class="card">' + img + "<h3>" + esc(name) + '</h3><div class="tag">' + esc(portion) + "</div>" + products +
+    "<details><summary>" + (optional ? "Как подать" : "Как готовить") + "</summary>" + list(steps, "ol") + "</details>" + homeRecipe +
+    (note ? '<p class="muted">' + esc(note) + "</p>" : "") + "</article>");
+}
+
+const cards = document.querySelector("#cards");
+for (const [name, portion, image, ingredients, steps, note, optional] of data) {
+  renderRecipe(cards, name, portion, image, ingredientLines(ingredients), steps, note, optional);
+  for (const [ingredient, amount, unit] of ingredients) {
+    const key = ingredient + "|" + unit;
+    totals.set(key, (totals.get(key) || 0) + amount);
+  }
+}
+
+const dessertCards = document.querySelector("#dessert-cards");
+for (const [name, portion, ingredients, steps, note] of desserts) {
+  renderRecipe(dessertCards, name, portion, "", ingredients, steps, note);
+}
+
+let saved={};try{saved=JSON.parse(localStorage.getItem('birthday-shopping-v1')||'{}')}catch(e){}const shopping=document.querySelector('#shopping');function update(){const all=[...shopping.querySelectorAll('input')];const n=all.filter(x=>x.checked).length;document.querySelector('#status').textContent=`Куплено: ${n} из ${all.length}`;document.querySelector('#progress').max=all.length;document.querySelector('#progress').value=n;try{localStorage.setItem('birthday-shopping-v1',JSON.stringify(saved))}catch(e){}};[...totals].sort((a,b)=>a[0].localeCompare(b[0],'ru')).forEach(([k,n])=>{let [a,u]=k.split('|');const l=document.createElement('label');l.innerHTML=`<input type="checkbox"><span>${esc(a)}</span><strong>${fmt(n,u)}</strong>`;const x=l.querySelector('input');x.checked=!!saved[k];x.onchange=()=>{saved[k]=x.checked;update()};shopping.append(l)});document.querySelector('#reset').onclick=()=>{saved={};shopping.querySelectorAll('input').forEach(x=>x.checked=false);update()};update();
 </script></html>
